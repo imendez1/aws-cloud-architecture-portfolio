@@ -2,9 +2,13 @@
 # Project 02 — Amazon EC2 Compute and Networking
 
 **Status:** Completed
+
 **Started:** November 17, 2026
+
 **Completed:** November 18, 2026
+
 **AWS Region:** US East (Ohio) — us-east-2  
+
 **Certification:** AWS Certified Solutions Architect — Associate (SAA-C03)
 
 ## Project Overview

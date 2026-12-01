@@ -1,8 +1,11 @@
 # Project 03 — AWS Elastic Load Balancing and Auto Scaling
 
 **Status:** Completed — November 20, 2026
+
 **Started:** November 19, 2026
+
 **AWS Certification:** AWS Certified Solutions Architect – Associate (SAA-C03)
+
 **Course:** Neal Davis — AWS Certified Solutions Architect Associate
 
 ## Project Overview
