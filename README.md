@@ -148,6 +148,36 @@ Configured automatic EC2 instance replacement, distributed HTTP traffic across m
 
 ---
 
+### Project 04 – Amazon VPC Networking and Security
+
+**Status:** Completed – December 1, 2026
+
+**AWS Services and Technologies:** Amazon VPC, Amazon EC2, Amazon S3, Amazon CloudWatch Logs, AWS IAM, Security Groups, Network ACLs, VPC Gateway Endpoints, VPC Flow Logs.
+
+**Project Summary:**
+
+Designed and implemented AWS virtual networking infrastructure, configured network security controls, established private connectivity to Amazon S3, and implemented network traffic monitoring.
+
+**Hands-On Implementations:**
+
+- Created and configured a custom Amazon VPC.
+- Configured and tested Security Groups and Network ACLs.
+- Implemented an Amazon S3 Gateway Endpoint.
+- Configured VPC Flow Logs with Amazon CloudWatch Logs.
+
+**Skills Demonstrated:**
+
+- AWS Virtual Networking
+- VPC and Subnet Configuration
+- CIDR Addressing and Network Routing
+- Network Security and Access Controls
+- Private AWS Service Connectivity
+- Network Monitoring and Troubleshooting
+
+**Project Documentation:** [View Project 04](projects/04-vpc-networking-security/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Services
