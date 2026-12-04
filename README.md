@@ -174,7 +174,7 @@ Designed and implemented AWS virtual networking infrastructure, configured netwo
 - Private AWS Service Connectivity
 - Network Monitoring and Troubleshooting
 
-**Project Documentation:** [View Project 04](projects/04-vpc-networking-security/README.md)
+[View Project 04 - Amazon VPC Networking and Security](projects/04-vpc-networking-security/README.md)
 
 ---
 
