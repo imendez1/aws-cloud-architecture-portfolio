@@ -178,6 +178,24 @@ Designed and implemented AWS virtual networking infrastructure, configured netwo
 
 ---
 
+### Project 05 – Amazon S3 Storage and Security
+
+**Status:** Completed – December 4, 2026
+
+This project demonstrates Amazon S3 object storage management, encryption enforcement, event-driven notifications, temporary object access, and serverless static website hosting.
+
+**Key Implementations:**
+
+- Amazon S3 Bucket and Object Management
+- Encryption Enforcement with AWS KMS
+- S3 Event Notifications with Amazon SNS
+- S3 Presigned URLs
+- Amazon S3 Static Website Hosting
+
+**AWS Services:** Amazon S3, AWS KMS, Amazon SNS, AWS IAM, AWS CLI
+
+[View Project 05 – Amazon S3 Storage and Security](./projects/05-s3-storage-security/README.md)
+
 ## Technologies and Tools
 
 ### AWS Services
