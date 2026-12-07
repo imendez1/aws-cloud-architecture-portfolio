@@ -196,6 +196,32 @@ This project demonstrates Amazon S3 object storage management, encryption enforc
 
 [View Project 05 – Amazon S3 Storage and Security](./projects/05-s3-storage-security/README.md)
 
+---
+
+### Project 06 – Amazon CloudFront Content Delivery and Caching
+
+**Status:** Completed  
+**Completion Date:** December 6, 2026
+
+Implemented a multi-origin content delivery architecture using Amazon CloudFront and Amazon S3, focusing on path-based routing, caching configuration, and secure origin access.
+
+**Key Implementations:**
+
+- Amazon CloudFront distribution configuration.
+- Integration of multiple Amazon S3 origins.
+- Amazon S3 static website hosting.
+- CloudFront cache behaviors and path-based routing.
+- Origin Access Control (OAC) configuration.
+- Amazon S3 bucket policy management.
+- CloudFront caching policy configuration.
+- Content delivery validation and AWS resource cleanup.
+
+**AWS Services and Features:** Amazon CloudFront, Amazon S3, Origin Access Control (OAC), S3 Bucket Policies.
+
+**Project Documentation:** [View Project 06 - Amazon CloudFront Content Delivery and Caching](projects/06-cloudfront-content-delivery/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Services
