@@ -4,10 +4,6 @@
 
 This project documents hands-on experience with AWS Identity and Access Management (IAM), focusing on secure access management, authentication, authorization, IAM policy evaluation, and least-privilege security practices.
 
-**Learning Resource:** Neal Davis — AWS Certified Solutions Architect Associate (SAA-C03)
-
-**WGU Course:** D319 — AWS Cloud Architecture
-
 **Project Status:** Completed — November 16, 2026
 
 **Scope:** AWS IAM course section, including supported hands-on exercises and security analysis.
@@ -115,8 +111,6 @@ The project reinforced the following security principles:
 8. Administrative permissions should be removed when they are no longer required.
 
 ## Project Outcome
-
-Completed Section 2 — AWS Identity and Access Management (IAM) of the SAA-C03 training course.
 
 Gained hands-on experience with IAM user creation, permission assignment and removal, AWS CLI troubleshooting, IAM policy simulation, and analysis of AWS Organizations restrictions.
 

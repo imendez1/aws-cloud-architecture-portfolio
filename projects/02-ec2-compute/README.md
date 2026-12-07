@@ -174,15 +174,6 @@ The following topics were covered through course lectures and architecture examp
 14. AWS Nitro improves EC2 performance and security.
 15. Proper resource cleanup and cost monitoring are essential AWS operational practices.
 
-## Course Completion
-
-**Neal Davis SAA-C03 Course — Section 3: Amazon EC2**
-
-- Lessons covered: 24–49
-- Section items completed: 27 of 27
-- Section completion: 100%
-- Completed: November 18, 2026
-
 ## Project Outcome
 
 Completed the Amazon EC2 section of the SAA-C03 course, combining conceptual architecture knowledge with hands-on exercises involving EC2 instances, IAM roles, monitoring, network interfaces, private subnets, bastion hosts, and NAT gateways.

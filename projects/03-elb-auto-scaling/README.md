@@ -4,10 +4,6 @@
 
 **Started:** November 19, 2026
 
-**AWS Certification:** AWS Certified Solutions Architect – Associate (SAA-C03)
-
-**Course:** Neal Davis — AWS Certified Solutions Architect Associate
-
 ## Project Overview
 
 This project demonstrates the deployment and management of scalable, highly available application infrastructure using Amazon EC2 Auto Scaling and Elastic Load Balancing.
@@ -256,13 +252,6 @@ Distributing application instances across multiple Availability Zones improves r
 - Automatic EC2 instance replacement
 - AWS infrastructure validation
 - AWS resource lifecycle management
-
-## Course Completion
-
-**Neal Davis AWS SAA-C03 Course — Section 4: Elastic Load Balancing and Auto Scaling**
-
-- Hands-on exercises successfully completed: 4
-- Section completed: November 20, 2026
 
 ## Resource Management
 

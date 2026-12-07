@@ -218,7 +218,7 @@ Implemented a multi-origin content delivery architecture using Amazon CloudFront
 
 **AWS Services and Features:** Amazon CloudFront, Amazon S3, Origin Access Control (OAC), S3 Bucket Policies.
 
-**Project Documentation:** [View Project 06 - Amazon CloudFront Content Delivery and Caching](projects/06-cloudfront-content-delivery/README.md)
+[View Project 06 - Amazon CloudFront Content Delivery and Caching](projects/06-cloudfront-content-delivery/README.md)
 
 ---
 
