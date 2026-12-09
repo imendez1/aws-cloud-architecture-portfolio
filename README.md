@@ -222,6 +222,29 @@ Implemented a multi-origin content delivery architecture using Amazon CloudFront
 
 ---
 
+### Project 07 — AWS Block and File Storage
+
+**Status:** Completed  
+**Completion Date:** December 9, 2026
+
+Implemented AWS block and file storage solutions using Amazon EBS, custom Amazon Machine Images (AMIs), and Amazon EFS. Demonstrated persistent storage, snapshot-based recovery, repeatable EC2 deployments, and secure shared file storage across multiple Availability Zones.
+
+**Key Implementations:**
+
+- Amazon EBS volume provisioning and persistent Linux mounting.
+- EBS snapshot creation and cross-AZ volume restoration.
+- Custom AMI creation and repeatable EC2 deployment.
+- Amazon EFS shared file storage across Availability Zones.
+- NFS connectivity and security group configuration.
+- EFS encryption-in-transit controls.
+- Storage validation and AWS resource cleanup.
+
+**AWS Services:** Amazon EC2, Amazon EBS, Amazon EFS, Amazon VPC, AWS IAM, and Security Groups.
+
+[View Project 07 — AWS Block and File Storage](projects/07-block-file-storage/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Services
