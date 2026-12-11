@@ -245,6 +245,34 @@ Implemented AWS block and file storage solutions using Amazon EBS, custom Amazon
 
 ---
 
+### Project 08 — AWS Container Deployment with ECS and Fargate
+
+**Status:** Completed — December 10, 2026
+
+**Overview:**
+
+Deployed and managed a containerized Nginx web application using Amazon ECS and AWS Fargate, demonstrating serverless container compute, container orchestration, task-level networking, application connectivity, and service management without provisioning underlying EC2 instances.
+
+**Key Implementations:**
+
+- Created an Amazon ECS cluster using AWS Fargate.
+- Configured an ECS task definition with container CPU and memory requirements.
+- Successfully deployed a standalone Nginx container.
+- Validated application connectivity through a public IP address.
+- Configured an ECS service with a desired task count of two.
+- Configured centralized container logging using Amazon CloudWatch Logs.
+- Completed AWS resource cleanup following implementation.
+
+**AWS Services and Technologies:**
+
+Amazon ECS, AWS Fargate, Amazon VPC, Elastic Network Interfaces, Security Groups, AWS IAM, Amazon CloudWatch Logs, Docker, and Nginx.
+
+**Project Documentation:**
+
+[View Project 08 — AWS Container Deployment with ECS and Fargate](./projects/08-ecs-fargate-container-deployment/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Services
