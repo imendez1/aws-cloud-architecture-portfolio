@@ -273,68 +273,186 @@ Amazon ECS, AWS Fargate, Amazon VPC, Elastic Network Interfaces, Security Groups
 
 ---
 
+### Project 09 — AWS Serverless Applications and Event-Driven Architecture
+
+**Status:** Completed — December 16, 2026
+
+**Overview:**
+
+Implemented serverless infrastructure automation, workflow orchestration, and application integration using AWS Lambda, AWS Step Functions, Amazon API Gateway, and Amazon S3.
+
+Successfully completed AWS hands-on exercises involving EC2 vertical scaling, workflow orchestration, and serverless application integration.
+
+Extended the original learning objectives through independently developed Python implementations, an IT service request processing workflow, a redesigned calculator frontend, and automated unit testing.
+
+**Key Implementations:**
+
+- Successfully resized an EC2 instance from t3.micro to t3.small using AWS Lambda and Boto3.
+- Configured and successfully executed an AWS Step Functions Standard workflow.
+- Demonstrated conditional branching, wait states, and parallel execution.
+- Deployed and validated a serverless calculator using Amazon S3, Amazon API Gateway, and AWS Lambda.
+- Developed an independent EC2 resizing automation function with configurable parameters, state preservation, logging, and exception handling.
+- Developed an IT service request processing workflow using Amazon States Language (ASL) and JSONata.
+- Developed an independent calculator backend with input validation, structured JSON responses, and error handling.
+- Designed a responsive calculator frontend using HTML, CSS, and JavaScript.
+- Implemented automated unit testing using Python unittest and unittest.mock.
+- Documented architecture diagrams, implementation files, testing results, and security considerations.
+
+**Testing and Validation:**
+
+- EC2 resizing unit tests: 12/12 passed.
+- Calculator backend unit tests: 18/18 passed.
+- Combined automated unit tests: 30/30 passed.
+- Local frontend validation: 4/4 passed.
+- Independent Step Functions JSON syntax validation: Passed.
+
+The original hands-on exercises were successfully performed in AWS. The independent implementations were developed with AI-assisted development support and validated locally without additional AWS deployments.
+
+**AWS Services and Technologies:**
+
+AWS Lambda, AWS Step Functions, Amazon API Gateway, Amazon S3, Amazon EC2, AWS IAM, Amazon CloudWatch, Python, Boto3, Amazon States Language (ASL), JSONata, HTML, CSS, JavaScript, JSON, unittest, and unittest.mock.
+
+**Project Documentation:**
+
+[View Project 09 — AWS Serverless Applications and Event-Driven Architecture](projects/09-serverless-event-driven-architecture/README.md)
+
+---
+
 ## Technologies and Tools
 
-### AWS Services
+### AWS Compute and Containers
 
 - Amazon Elastic Compute Cloud (EC2)
+- EC2 Auto Scaling
+- EC2 Launch Templates
+- Amazon Machine Images (AMIs)
+- Amazon Elastic Container Service (ECS)
+- AWS Fargate
+- AWS Lambda
+
+### AWS Networking and Content Delivery
+
 - Amazon Virtual Private Cloud (VPC)
-- AWS Identity and Access Management (IAM)
-- AWS Organizations and Service Control Policies (SCPs)
-- AWS Security Token Service (STS)
-- Amazon CloudWatch
-- AWS CloudShell
-- Amazon EC2 NAT Gateways
-- Amazon EC2 Elastic Network Interfaces (ENIs)
-- Amazon EC2 Elastic IP Addresses
-- Amazon EC2 Auto Scaling
 - Elastic Load Balancing (ELB)
 - Application Load Balancer (ALB)
 - Network Load Balancer (NLB)
-- EC2 Launch Templates
 - Elastic Load Balancing Target Groups
+- NAT Gateways
+- Elastic Network Interfaces (ENIs)
+- Elastic IP Addresses
+- VPC Gateway Endpoints
+- VPC Flow Logs
+- Amazon CloudFront
+- Origin Access Control (OAC)
 
-### Cloud Infrastructure and Security
+### AWS Storage
+
+- Amazon Simple Storage Service (S3)
+- Amazon Elastic Block Store (EBS)
+- Amazon Elastic File System (EFS)
+- EBS Snapshots
+- S3 Presigned URLs
+- S3 Static Website Hosting
+- Network File System (NFS)
+
+### AWS Security and Identity Management
+
+- AWS Identity and Access Management (IAM)
+- AWS Organizations
+- Service Control Policies (SCPs)
+- AWS Security Token Service (STS)
+- AWS Key Management Service (KMS)
+- IAM Policy Simulator
+- IAM Roles and Permissions Policies
+- Security Groups
+- Network Access Control Lists (NACLs)
+- S3 Bucket Policies
+- Least-Privilege Security
+- Encryption at Rest and in Transit
+- EC2 Instance Metadata Service (IMDSv1 and IMDSv2)
+
+### AWS Serverless and Application Integration
+
+- AWS Lambda
+- AWS Step Functions
+- Amazon API Gateway
+- Amazon Simple Notification Service (SNS)
+- Amazon States Language (ASL)
+- JSONata
+- HTTP API Integration
+- Event-Driven Architecture
+- Serverless Workflow Orchestration
+- Conditional Branching and Parallel Execution
+- Cross-Origin Resource Sharing (CORS)
+
+### AWS Monitoring and Operations
+
+- Amazon CloudWatch
+- Amazon CloudWatch Logs
+- CloudWatch Alarms and Metrics
+- EC2 Status Checks
+- VPC Traffic Monitoring
+- Container Logging
+- Step Functions Execution Monitoring
+- AWS Resource Lifecycle Management
+- Cloud Infrastructure Troubleshooting
+- AWS Cost Optimization
+
+### Cloud Architecture and Infrastructure
 
 - EC2 Instance Deployment and Management
-- EC2 Security Groups
-- IAM Roles and Permissions Policies
-- EC2 User Data and Instance Metadata
-- IMDSv1 and IMDSv2
-- Public, Private, and Elastic IP Addressing
-- VPC Subnets and Route Tables
-- Bastion Host Configuration
-- NAT Gateway Configuration
-- SSH and RDP Connectivity
-- Cloud Monitoring and Troubleshooting
-- Least-Privilege Security
-- EC2 Pricing and Cost Optimization
-- AWS Resource Lifecycle Management
-- EC2 Auto Scaling Group Configuration
+- Vertical and Horizontal Scaling
+- High Availability and Fault Tolerance
 - Multi-Availability Zone Deployments
-- Application Load Balancer Configuration
-- Network Load Balancer Configuration
+- Public and Private Subnet Configuration
+- CIDR Addressing and Network Routing
+- Bastion Host Configuration
+- Public, Private, and Elastic IP Addressing
+- Private AWS Service Connectivity
+- Cross-VPC Connectivity Testing
+- Load Balancer Configuration
+- HTTP and TCP Listener Configuration
 - Target Groups and Health Checks
 - Dynamic Scaling Policies
-- CloudWatch Alarms and Metrics
-- HTTP and TCP Listener Configuration
-- Elastic IP Address Management
-- Application Load Testing
-- Cross-VPC Connectivity Testing
 - Automatic EC2 Instance Replacement
-- High Availability and Fault Tolerance
+- Application Load Testing
+- Persistent Block Storage
+- Snapshot-Based Recovery
+- Shared File Storage
+- Content Delivery and Caching
+- Container Deployment and Orchestration
+- Infrastructure Automation
+- Serverless Application Architecture
+- Frontend and Backend Integration
+
+### Programming and Scripting
+
+- Python
+- Boto3 (AWS SDK for Python)
+- Bash Scripting
+- HTML
+- CSS
+- JavaScript
+- JSON
+- Amazon States Language (ASL)
+- JSONata
 
 ### Development and Administration Tools
 
+- AWS Management Console
 - AWS Command Line Interface (CLI)
+- AWS CloudShell
 - Visual Studio Code
 - Git and GitHub
 - Windows PowerShell
 - Linux Command Line
-- SSH and Remote Desktop Protocol (RDP)
-- JSON
-- Bash Scripting
+- SSH
+- Remote Desktop Protocol (RDP)
+- Docker
+- Nginx
+- Apache HTTP Server
 - curl
+- Mermaid Architecture Diagrams
 
 ## Learning Objectives
 
@@ -349,8 +467,14 @@ Amazon ECS, AWS Fargate, Amazon VPC, Elastic Network Interfaces, Security Groups
 
 ## Security Notice
 
-All projects are developed in a learning environment.
+All projects are developed in a controlled learning environment for educational and professional development purposes.
 
-No AWS credentials, passwords, access keys, private keys, account identifiers, or other sensitive information are intentionally published in this repository.
+No AWS credentials, passwords, access keys, private keys, or other sensitive information are intentionally published in this repository.
 
-Temporary AWS resources are deleted after lab completion to reduce unnecessary costs.
+Screenshots and source files are reviewed and sanitized before publication. Account-specific identifiers and deployment endpoints are redacted or replaced with placeholders where appropriate.
+
+Temporary AWS resources are removed after hands-on exercises where cleanup is confirmed to minimize unnecessary costs.
+
+Resource cleanup details, implementation limitations, and security considerations are documented within the individual project README files where applicable.
+
+These projects demonstrate hands-on cloud architecture experience and are not intended to represent production-ready deployments.

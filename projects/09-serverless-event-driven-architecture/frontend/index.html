@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Serverless Calculator</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            background: #0f172a;
+            color: #e2e8f0;
+            font-family: Arial, sans-serif;
+        }
+
+        .calculator {
+            width: 100%;
+            max-width: 460px;
+            padding: 32px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 26px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 28px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        button {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input,
+        select {
+            margin-bottom: 20px;
+            border: 1px solid #475569;
+            background: #0f172a;
+            color: #f8fafc;
+        }
+
+        input:focus,
+        select:focus,
+        button:focus-visible {
+            outline: 2px solid #38bdf8;
+            outline-offset: 3px;
+        }
+
+        button {
+            border: none;
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #7dd3fc;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        .output {
+            margin-top: 24px;
+            padding: 20px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            overflow-wrap: anywhere;
+        }
+
+        .output-label {
+            color: #94a3b8;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        #result {
+            margin: 12px 0 0;
+            font-size: 22px;
+        }
+
+        .success {
+            color: #4ade80;
+        }
+
+        .error {
+            color: #f87171;
+        }
+
+        footer {
+            margin-top: 24px;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="calculator">
+        <h1>AWS Serverless Calculator</h1>
+
+        <p class="subtitle">
+            A serverless web application powered by Amazon S3,
+            Amazon API Gateway and AWS Lambda.
+        </p>
+
+        <form id="calculator-form">
+            <label for="num1">First number</label>
+            <input
+                id="num1"
+                type="number"
+                step="any"
+                placeholder="Enter first number"
+                required
+            >
+
+            <label for="operation">Arithmetic operation</label>
+            <select id="operation" required>
+                <option value="add">Addition (+)</option>
+                <option value="subtract">Subtraction (-)</option>
+                <option value="multiply">Multiplication (×)</option>
+                <option value="divide">Division (÷)</option>
+            </select>
+
+            <label for="num2">Second number</label>
+            <input
+                id="num2"
+                type="number"
+                step="any"
+                placeholder="Enter second number"
+                required
+            >
+
+            <button id="calculate-button" type="submit">
+                Calculate
+            </button>
+        </form>
+
+        <section class="output" aria-label="Calculation result">
+            <span class="output-label">Result</span>
+            <p id="result" role="status" aria-live="polite">
+                Awaiting calculation
+            </p>
+        </section>
+
+        <footer>
+            AWS Cloud Architecture Portfolio<br>
+            Serverless Applications and Event-Driven Architecture
+        </footer>
+    </main>
+
+    <script>
+        // Replace this placeholder with your deployed API endpoint.
+        const API_ENDPOINT =
+            "https://YOUR-API-ID.execute-api.us-east-2.amazonaws.com/prod/calculate";
+
+        const form = document.getElementById("calculator-form");
+        const button = document.getElementById("calculate-button");
+        const result = document.getElementById("result");
+
+        function displayResult(message, status = "") {
+            result.textContent = message;
+            result.className = status;
+        }
+
+        function getCalculationParameters() {
+            const firstInput = document.getElementById("num1").value;
+            const secondInput = document.getElementById("num2").value;
+            const operation = document.getElementById("operation").value;
+
+            if (firstInput.trim() === "" || secondInput.trim() === "") {
+                throw new Error("Both numeric values are required.");
+            }
+
+            const firstNumber = Number(firstInput);
+            const secondNumber = Number(secondInput);
+
+            if (!Number.isFinite(firstNumber) ||
+                !Number.isFinite(secondNumber)) {
+                throw new Error("Please enter two valid finite numbers.");
+            }
+
+            if (operation === "divide" && secondNumber === 0) {
+                throw new Error("Division by zero is not allowed.");
+            }
+
+            return new URLSearchParams({
+                operation: operation,
+                num1: String(firstNumber),
+                num2: String(secondNumber)
+            });
+        }
+
+        async function requestCalculation(parameters) {
+            if (API_ENDPOINT.includes("YOUR-API-ID")) {
+                throw new Error(
+                    "Configure the API endpoint before requesting calculations."
+                );
+            }
+
+            const url = new URL(API_ENDPOINT);
+            url.search = parameters.toString();
+
+            const response = await fetch(url, {
+                method: "GET",
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            const payload = await response.json();
+
+            if (!response.ok || payload.status !== "success") {
+                throw new Error(
+                    payload.message || "The calculation request failed."
+                );
+            }
+
+            if (typeof payload.result !== "number" ||
+                !Number.isFinite(payload.result)) {
+                throw new Error("The API returned an invalid result.");
+            }
+
+            return payload.result;
+        }
+
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            button.disabled = true;
+            button.textContent = "Calculating...";
+            displayResult("Processing request...");
+
+            try {
+                const parameters = getCalculationParameters();
+                const calculation = await requestCalculation(parameters);
+
+                displayResult(String(calculation), "success");
+
+            } catch (error) {
+                displayResult(
+                    error.message || "An unexpected error occurred.",
+                    "error"
+                );
+
+            } finally {
+                button.disabled = false;
+                button.textContent = "Calculate";
+            }
+        });
+    </script>
+</body>
+</html>

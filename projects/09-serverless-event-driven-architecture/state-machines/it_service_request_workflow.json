@@ -1,0 +1,98 @@
+
+{
+  "Comment": "Simulated IT service request processing using AWS Step Functions and JSONata.",
+  "QueryLanguage": "JSONata",
+  "StartAt": "ValidateRequest",
+  "States": {
+    "ValidateRequest": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Condition": "{% $type($states.input.requestId) = 'string' and $states.input.requestId != '' and $states.input.category in ['network', 'cloud', 'hardware', 'software'] and $states.input.severity in ['low', 'medium', 'high', 'critical'] %}",
+          "Next": "InitializeRequest"
+        }
+      ],
+      "Default": "RejectRequest"
+    },
+    "RejectRequest": {
+      "Type": "Fail",
+      "Error": "InvalidServiceRequest",
+      "Cause": "A valid request ID, category and severity are required."
+    },
+    "InitializeRequest": {
+      "Type": "Pass",
+      "Assign": {
+        "requestId": "{% $states.input.requestId %}",
+        "category": "{% $states.input.category %}",
+        "severity": "{% $states.input.severity %}",
+        "receivedAt": "{% $now() %}"
+      },
+      "Next": "SimulateProcessingDelay"
+    },
+    "SimulateProcessingDelay": {
+      "Type": "Wait",
+      "Seconds": 2,
+      "Next": "EvaluateRequest"
+    },
+    "EvaluateRequest": {
+      "Type": "Parallel",
+      "Branches": [
+        {
+          "StartAt": "DeterminePriority",
+          "States": {
+            "DeterminePriority": {
+              "Type": "Pass",
+              "Output": {
+                "priority": "{% $severity = 'critical' ? 'P1' : ($severity = 'high' ? 'P2' : ($severity = 'medium' ? 'P3' : 'P4')) %}"
+              },
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "DetermineSupportTeam",
+          "States": {
+            "DetermineSupportTeam": {
+              "Type": "Pass",
+              "Output": {
+                "assignedTeam": "{% $category = 'network' ? 'Network Operations' : ($category = 'cloud' ? 'Cloud Operations' : ($category = 'hardware' ? 'Hardware Support' : 'Application Support')) %}"
+              },
+              "End": true
+            }
+          }
+        }
+      ],
+      "Next": "GenerateRequestSummary",
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.QueryEvaluationError"
+          ],
+          "Next": "ProcessingFailed"
+        }
+      ]
+    },
+    "ProcessingFailed": {
+      "Type": "Fail",
+      "Error": "RequestProcessingError",
+      "Cause": "The service request could not be processed."
+    },
+    "GenerateRequestSummary": {
+      "Type": "Pass",
+      "Output": {
+        "requestId": "{% $requestId %}",
+        "category": "{% $category %}",
+        "severity": "{% $severity %}",
+        "priority": "{% $states.input[0].priority %}",
+        "assignedTeam": "{% $states.input[1].assignedTeam %}",
+        "receivedAt": "{% $receivedAt %}",
+        "processedAt": "{% $now() %}",
+        "status": "assigned"
+      },
+      "Next": "RequestCompleted"
+    },
+    "RequestCompleted": {
+      "Type": "Succeed"
+    }
+  }
+}
