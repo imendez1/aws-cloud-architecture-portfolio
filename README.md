@@ -318,6 +318,40 @@ AWS Lambda, AWS Step Functions, Amazon API Gateway, Amazon S3, Amazon EC2, AWS I
 
 ---
 
+### Project 10 — AWS Database and Analytics Architecture
+
+**Status:** Completed — December 26, 2026
+
+**Overview:**
+
+Implemented managed relational and serverless NoSQL database architectures using Amazon RDS and Amazon DynamoDB.
+
+Demonstrated database provisioning, read scalability, encryption, backup and recovery, data retrieval operations, and cross-Region database replication configuration.
+
+**Key Implementations:**
+
+- Deployed Amazon RDS MySQL databases.
+- Configured a same-Region read replica across separate Availability Zones.
+- Configured database storage, encryption, automated backups, and monitoring.
+- Created and copied encrypted Amazon RDS snapshots.
+- Successfully restored an RDS database from an encrypted snapshot.
+- Deployed an Amazon DynamoDB table with a composite primary key.
+- Imported JSON data using AWS CloudShell and AWS CLI.
+- Successfully performed batch write, scan, and query operations.
+- Configured DynamoDB Global Tables across two AWS Regions.
+- Documented architecture diagrams, deployment configurations, security considerations, and validation results.
+- Removed all AWS resources following completion of the hands-on exercises.
+
+**AWS Services and Technologies:**
+
+Amazon RDS, MySQL, Amazon DynamoDB, DynamoDB Global Tables, DynamoDB Streams, Amazon EBS, AWS KMS, Amazon VPC, Amazon CloudWatch, AWS IAM, AWS CloudShell, AWS CLI, JSON, and Mermaid.
+
+**Project Documentation:**
+
+[View Project 10 — AWS Database and Analytics Architecture](projects/10-database-analytics-architecture/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Compute and Containers
