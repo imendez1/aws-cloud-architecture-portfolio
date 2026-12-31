@@ -14,7 +14,7 @@ The implementations explore how AWS deployment and management services can simpl
 | Category | Details |
 |---|---|
 | Project Number | 11 |
-| Project Status | Completed — Pending GitHub Publication |
+| Project Status | Completed — Published |
 | Start Date | December 30, 2026 |
 | Completion Date | December 31, 2026 |
 | AWS Region | US East (Ohio) — us-east-2 |
