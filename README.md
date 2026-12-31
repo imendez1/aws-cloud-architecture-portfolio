@@ -352,6 +352,41 @@ Amazon RDS, MySQL, Amazon DynamoDB, DynamoDB Global Tables, DynamoDB Streams, Am
 
 ---
 
+### Project 11 — AWS Deployment, Infrastructure as Code, and Management
+
+**Status:** Completed — December 31, 2026
+
+**Overview:**
+
+Implemented AWS infrastructure provisioning, modular infrastructure deployment, managed application deployment, configuration compliance monitoring, and automated security remediation.
+
+Demonstrated Infrastructure as Code, controlled infrastructure changes, application environment management, and cloud infrastructure lifecycle automation.
+
+**Key Implementations:**
+
+- Created and updated AWS CloudFormation stacks using YAML templates.
+- Provisioned Amazon EC2 instances, security groups, EBS volumes, and S3 buckets through Infrastructure as Code.
+- Reviewed and executed CloudFormation change sets.
+- Deployed nested CloudFormation stacks using AWS CLI and AWS CloudShell.
+- Provisioned and validated VPCs, subnets, and route tables.
+- Deployed and troubleshot a Node.js application using AWS Elastic Beanstalk.
+- Configured AWS IAM roles and automation permissions.
+- Implemented AWS Config compliance rules and automated remediation using AWS Systems Manager.
+- Verified automated removal of noncompliant security group ingress rules.
+- Explored AWS Secrets Manager, SSM Parameter Store, and AWS Resource Access Manager.
+- Documented four architecture diagrams and 29 sanitized implementation screenshots.
+- Removed all temporary AWS resources following completion of the hands-on exercises.
+
+**AWS Services and Technologies:**
+
+AWS CloudFormation, Amazon EC2, Amazon EBS, Amazon S3, Amazon VPC, AWS Elastic Beanstalk, AWS IAM, AWS Config, AWS Systems Manager, SSM Parameter Store, AWS Secrets Manager, AWS Resource Access Manager, AWS CloudShell, AWS CLI, YAML, JSON, Node.js, and Mermaid.
+
+**Project Documentation:**
+
+[View Project 11 — AWS Deployment, Infrastructure as Code, and Management](projects/11-deployment-management-architecture/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Compute and Containers
