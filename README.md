@@ -387,6 +387,38 @@ AWS CloudFormation, Amazon EC2, Amazon EBS, Amazon S3, Amazon VPC, AWS Elastic B
 
 ---
 
+### Project 12 — AWS Monitoring, Logging, and Auditing Architecture
+
+**Status:** Completed — January 2, 2027
+
+**Overview:**
+
+Implemented centralized AWS API activity auditing using a multi-Region AWS CloudTrail trail and Amazon S3 for persistent audit log storage.
+
+Demonstrated active trail logging, hierarchical log organization, and successful delivery of compressed audit logs.
+
+**Key Implementations:**
+
+- Created and configured a multi-Region AWS CloudTrail trail.
+- Configured an Amazon S3 destination for audit log delivery.
+- Verified active CloudTrail logging status.
+- Verified account-specific, regional, and date-based log organization.
+- Verified the presence of CloudTrail log and digest directories.
+- Confirmed successful delivery of compressed JSON audit log files.
+- Documented the architecture using a Mermaid diagram.
+- Captured and sanitized six implementation screenshots.
+- Deleted temporary AWS resources after successful validation.
+
+**AWS Services and Technologies:**
+
+AWS CloudTrail, Amazon S3, AWS IAM, JSON, GZIP, Mermaid
+
+**Project Documentation:**
+
+[View Project 12 — AWS Monitoring, Logging, and Auditing Architecture](projects/12-monitoring-logging-auditing/README.md)
+
+---
+
 ## Technologies and Tools
 
 ### AWS Compute and Containers
