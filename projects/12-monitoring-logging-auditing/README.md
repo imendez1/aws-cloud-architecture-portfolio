@@ -14,7 +14,7 @@ The implementation focuses on multi-Region audit logging, security visibility, l
 | Category | Details |
 |---|---|
 | Project Number | 12 |
-| Project Status | Completed — Pending GitHub Publication |
+| Project Status | Completed — Published |
 | Start Date | January 1, 2027 |
 | Completion Date | January 2, 2027 |
 | AWS Region | US East (Ohio) — us-east-2 |
